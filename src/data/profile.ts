@@ -27,7 +27,7 @@ export const PROFILE = {
     "I'm a technology professional interested in understanding how digital products work, how people interact with them, and how thoughtful analysis, testing and design can make experiences better.",
   portraitSrc: `${BASE_PATH}/images/profile/profile.png`,
   portraitAlt: "Editorial portrait of Mithali Kunder",
-  resumePath: `${BASE_PATH}/resume/resume.pdf`,
+  resumePath: `${BASE_PATH}/documents/Mithali_Kunder_Resume.pdf`,
   email: "mithali.kunder8@gmail.com",
   phone: "+91-7483959076",
   socials: {
