@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Bodoni_Moda, Inter_Tight } from "next/font/google";
 import { MotionConfig } from "framer-motion";
@@ -35,7 +36,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bodoniModa.variable} ${interTight.variable}`}>
+    <html
+      lang="en"
+      className={`${bodoniModa.variable} ${interTight.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script
           dangerouslySetInnerHTML={{
